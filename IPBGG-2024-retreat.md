@@ -20,3 +20,59 @@ Results data associated with Wallace et al (2018) were downloaded from [FigShare
 ### RNAseq dataset
 
 Metadata for SRA associated with PRJNA383416 ([Kremling et al. 2018](https://www.nature.com/articles/nature25966)) were first filtered to recover only samples from leaf - day and night (LMAD and LMAN).
+
+## Quality check
+
+### 16S dataset
+
+Running `FastQC v0.11.9`:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=fastqc_wallace2018
+#SBATCH --partition=batch
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=1G
+#SBATCH --time=1:00:00
+#SBATCH --output=fastqc_%A-%a.out
+#SBATCH --error=fastqc_%A-%a.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --array=1-592
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+FASTQ1=`ls -1 /home/rc61809/16S_Wallace2018/RawReads/*_1.fastq.gz| head -n $SLURM_ARRAY_TASK_ID| tail -n1`
+FASTQ2=`echo $FASTQ1 | sed 's/_1.fastq.gz/_2.fastq.gz/g'`
+OUTDIR=`echo $FASTQ1 | cut -f6 -d'/' | sed 's/_1.fastq.gz//g' | sed 's/$/_fastqc/g'`
+
+if [ ! -d $OUTDIR ]; then
+  mkdir $OUTDIR
+fi
+
+mkdir $OUTDIR/{1,2}
+
+ml FastQC/0.11.9-Java-11 # Load software module
+
+fastqc --outdir "$OUTDIR"/1 $FASTQ1
+fastqc --outdir "$OUTDIR"/2 $FASTQ2
+```
+
+### RNAseq dataset
+
+Running `FastQC v0.11.9`:
+
+```bash
+for FASTQ in $(ls *.fastq.gz);
+ do
+ echo $FASTQ;
+ OUTDIR=`echo $FASTQ | sed 's/.fastq.gz/_fastqc/g'`;
+ if [ ! -d $OUTDIR ];
+  then
+  mkdir $OUTDIR;
+  fastqc -o $OUTDIR $FASTQ;
+ fi;
+done;
+```
+
