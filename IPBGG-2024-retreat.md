@@ -279,6 +279,8 @@ qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/
 
  * silva-138-99-nb-classifier.qza (SILVA 138 Full length)
 
+This is a pre-trained model available in Qiime2 [data resources page](https://docs.qiime2.org/2023.7/data-resources/).
+
 #### Actual classifier
 
 Running classifier for Forward:
