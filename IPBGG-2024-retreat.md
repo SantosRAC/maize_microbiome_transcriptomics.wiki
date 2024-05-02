@@ -314,7 +314,14 @@ qiime feature-classifier classify-sklearn \
 #### Generating taxonomic bar plots
 
 
-### Diagnostics step - comparing ASV with OTU in the original manuscript
+### Diagnostics/consistency step - comparing ASVs with OTUs in the original manuscript
+
+#### Overview of taxonomy in both analyses
+
+
+
+#### Comparison of representative sequences for ASVs and OTUs
+
 
 
 ### Taxonomy-based ASV Filtering
