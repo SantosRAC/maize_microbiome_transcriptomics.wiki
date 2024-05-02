@@ -15,5 +15,7 @@ They are mentioned in [Wallace et al (2018)](https://apsjournals.apsnet.org/doi/
 
 Additional information can be found on [ebi (biosample)](https://www.ebi.ac.uk/biosamples/samples/SAMN15569640).
 
+Results data associated with Wallace et al (2018) were downloaded from [FigShare](https://doi.org/10.6084/m9.figshare.5886769.v2). Codes are also available in a [Github repository](https://github.com/wallacelab/paper-maize-phyllosphere-2014).
+
 ### RNAseq dataset
 
