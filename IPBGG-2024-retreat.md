@@ -290,3 +290,31 @@ Running classifier for Forward:
 
 #### Generating taxonomic bar plots
 
+
+### Diagnostics step - comparing ASV with OTU in the original manuscript
+
+
+### Taxonomy-based ASV Filtering
+
+
+### Clustering ASVs into OTUs
+
+
+### Integration of RNAseq and 16S - correlation analyses
+
+
+#### Normalization of ASV count matrices
+
+
+
+#### Normalization of RNAseq data
+
+
+
+#### Actual correlation analyses with CorALS
+
+
+
+
+
+
