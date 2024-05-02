@@ -4,6 +4,8 @@
 
 ### 16S dataset
 
+Paired-end reads, 2x 200bp, were obtained on a Illumina HiSeq 2500.
+
 Chloroplast-discriminating primers:
 
 * 799F (59-TCGTCGGCAGCGTCAGATGTGTATAAGAGACAGACCMGGATTAGATACCCKG-39)
@@ -18,6 +20,8 @@ Additional information can be found on [ebi (biosample)](https://www.ebi.ac.uk/b
 Results data associated with Wallace et al (2018) were downloaded from [FigShare](https://doi.org/10.6084/m9.figshare.5886769.v2). Codes are also available in a [Github repository](https://github.com/wallacelab/paper-maize-phyllosphere-2014).
 
 ### RNAseq dataset
+
+3′ mRNA sequencing method (QuantSeq, Lexogen GmBH) 90 nucleotide single-end reads using Illumina TruSeq primers on an Illumina NextSeq 500 with v2 chemistry.
 
 Metadata for SRA associated with PRJNA383416 ([Kremling et al. 2018](https://www.nature.com/articles/nature25966)) were first filtered to recover only samples from leaf - day and night (LMAD and LMAN).
 
@@ -117,3 +121,5 @@ cutadapt -q 20,20 -m 150:0 --cores=8 -g TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG -G GTC
 
 
 ### RNAseq dataset - TrimGalore
+
+RNAseq 
