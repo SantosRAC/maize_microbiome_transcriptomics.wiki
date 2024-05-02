@@ -76,3 +76,9 @@ for FASTQ in $(ls *.fastq.gz);
 done;
 ```
 
+## Quality trimming
+
+### 16S dataset - Cutadapt
+
+
+### RNAseq dataset - TrimGalore
