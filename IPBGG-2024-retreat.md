@@ -310,8 +310,31 @@ qiime feature-classifier classify-sklearn \
   --o-classification silva_taxonomy_fw_q20_150bp.qza
 ```
 
-
 #### Generating taxonomic bar plots
+
+Taxonomic bar plots were generated with the `qiime taxa barplot` tool:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=taxonomic_bar_plot_qiime2_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=2G
+#SBATCH --time=2:00:00
+#SBATCH --output=taxonomic_bar_plot_q20_150bp_qiime2.out
+#SBATCH --error=taxonomic_bar_plot_q20_150bp_qiime2.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7  # Load software module
+
+qiime taxa barplot --i-table ../../dada2/q20_150bp/table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --i-taxonomy silva_taxonomy_fw_q20_150bp.qza --m-metadata-file /home/rc61809/16S_Wallace2018/Metadata/sample-metadata.tsv --o-visualization taxa-bar-plots_assingle_forward_q20_150bp_silva.qza
+```
 
 
 ### Diagnostics/consistency step - comparing ASVs with OTUs in the original manuscript
