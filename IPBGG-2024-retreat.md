@@ -19,3 +19,4 @@ Results data associated with Wallace et al (2018) were downloaded from [FigShare
 
 ### RNAseq dataset
 
+Metadata for SRA associated with PRJNA383416 ([Kremling et al. 2018](https://www.nature.com/articles/nature25966)) were first filtered to recover only samples from leaf - day and night (LMAD and LMAN).
