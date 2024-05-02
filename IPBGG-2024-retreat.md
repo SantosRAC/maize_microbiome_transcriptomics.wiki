@@ -137,6 +137,8 @@ done;
 
 ## Quantifying gene expression
 
-Expression was quantified against the transcriptome derived from representative transcripts of [Maize v5 from Phytozome](https://phytozome-next.jgi.doe.gov/info/Zmays_Zm_B73_REFERENCE_NAM_5_0_55).
+Expression was quantified against the transcriptome derived from representative transcripts of [Maize v5 from Phytozome](https://phytozome-next.jgi.doe.gov/info/Zmays_Zm_B73_REFERENCE_NAM_5_0_55). The original file (Zmays_833_Zm-B73-REFERENCE-NAM-5.0.55.transcript_primaryTranscriptOnly.fa.gz) was modified to leave only the transcript identifiers on FASTA headers (without descriptions).
+
+ * 
 
 
