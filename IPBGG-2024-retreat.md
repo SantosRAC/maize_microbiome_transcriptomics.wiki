@@ -139,6 +139,22 @@ done;
 
 Expression was quantified against the transcriptome derived from representative transcripts of [Maize v5 from Phytozome](https://phytozome-next.jgi.doe.gov/info/Zmays_Zm_B73_REFERENCE_NAM_5_0_55). The original file (Zmays_833_Zm-B73-REFERENCE-NAM-5.0.55.transcript_primaryTranscriptOnly.fa.gz) was modified to leave only the transcript identifiers on FASTA headers (without descriptions).
 
- * 
+### Indexing the transcriptome
+
+```bash
+salmon index --transcripts Zma2_rnas.fa --index index # maize v5
+```
+
+### Quantifying transcript expression
+
+Using the trimmed reads from TrimGalore to quantify expression in `salmon v1.9`:
+
+```bash
+for SAMPLE in $(ls *trim_galore/*_trimmed.fq.gz);
+ do
+ OUTDIR=`echo $SAMPLE | cut -f1 -d'/' | sed 's/_trim_galore/_Zma2_quant/g'`;
+ salmon quant --threads 6 -i /media/renato/SSD1TB/Projects/UGA_BEPE_RenatoSantos/RNAseq/maize_transcriptomes/Zmays_Zm_B73_REFERENCE_NAM_5_0_55/index -l A -r "$SAMPLE" -o "$OUTDIR"
+done;
+```
 
 
