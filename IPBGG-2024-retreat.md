@@ -80,5 +80,40 @@ done;
 
 ### 16S dataset - Cutadapt
 
+Given that we observed low quality in general for in FastQC results, we decided to proceed to downstream analyses with the Forward reads only. `Cutadapt v4.5` was used to trim using minimum quality threshold of 20 in both read sides and a minimum length of 150bp for forward reads.
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=cutadapt_wallace2018_q20_150bp
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=64G
+#SBATCH --time=10:00:00
+#SBATCH --output=cutadapt_q20_150bp_%A-%a.out
+#SBATCH --error=cutadapt_q20_150bp_%A-%a.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --array=1-592
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+FASTQ1=`ls -1 /home/rc61809/16S_Wallace2018/RawReads/*_1.fastq.gz| head -n $SLURM_ARRAY_TASK_ID| tail -n1`
+FASTQ2=`echo $FASTQ1 | sed 's/_1.fastq.gz/_2.fastq.gz/g'`
+OUTDIR=`echo $FASTQ1 | cut -f6 -d'/' | sed 's/_1.fastq.gz//g' | sed 's/$/_cutadapt/g'`
+OUTFASTQ1=`echo $FASTQ1 | cut -f6 -d'/'| sed 's/_1.fastq.gz/.out_1.fastq.gz/g'`
+OUTFASTQ2=`echo $FASTQ2 | cut -f6 -d'/'| sed 's/_2.fastq.gz/.out_2.fastq.gz/g'`
+
+if [ ! -d $OUTDIR ]; then
+  mkdir $OUTDIR
+fi
+
+ml cutadapt/4.5-GCCcore-11.3.0  # Load software module
+
+cutadapt -q 20,20 -m 150:0 --cores=8 -g TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG -G GTCTCGTGGGCTCGGAGATGTGTATAAGAGACAG -a CTGTCTCTTATA -A CTGTCTCTTATA -o $OUTDIR/$OUTFASTQ1 -p $OUTDIR/$OUTFASTQ2 $FASTQ1 $FASTQ2
+```
+
 
 ### RNAseq dataset - TrimGalore
