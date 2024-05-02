@@ -1,7 +1,7 @@
 Laboratories involved:
 
  * [Computational, Evolutionary and Systems Biology Laboratory (LabBCES)](https://labbces.cena.usp.br/)
- * [Wallace Lab](https://wallacelab.uga.edu/)
+ * [Wallace Lab](https://wallacelab.uga.edu/) (place of research internship abroad)
 
 Institutional support: 
 
