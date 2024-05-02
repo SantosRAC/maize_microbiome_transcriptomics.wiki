@@ -284,7 +284,28 @@ qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/
 Running classifier for Forward:
 
 ```bash
+#!/bin/bash
+#SBATCH --job-name=feature-classifier_qiime2_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=44G
+#SBATCH --time=10:00:00
+#SBATCH --output=feature_classifier_q20_150bp_qiime2.out
+#SBATCH --error=feature_classifier_q20_150bp_qiime2.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
 
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7  # Load software module
+
+qiime feature-classifier classify-sklearn \
+  --i-classifier ../silva-138-99-nb-classifier.qza \
+  --i-reads /scratch/rc61809/16S_pipeline/dada2/q20_150bp/rep-seqs-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza \
+  --o-classification silva_taxonomy_fw_q20_150bp.qza
 ```
 
 
