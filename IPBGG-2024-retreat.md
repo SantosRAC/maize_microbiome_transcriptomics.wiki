@@ -300,18 +300,18 @@ Running classifier for Forward:
 ### Clustering ASVs into OTUs
 
 
-### Integration of RNAseq and 16S - correlation analyses
+## Integration of RNAseq and 16S - correlation analyses
 
 
-#### Normalization of ASV count matrices
-
-
-
-#### Normalization of RNAseq data
+### Normalization of ASV count matrices
 
 
 
-#### Actual correlation analyses with CorALS
+### Normalization of RNAseq data
+
+
+
+### Actual correlation analyses with CorALS
 
 
 
