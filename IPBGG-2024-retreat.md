@@ -272,3 +272,21 @@ ml QIIME2/2023.7  # Load software module
 
 qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/paired-end_wallace2018_assingle_forward_q20_150bp.qza --p-trunc-len 0 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza
 ```
+
+### Classifying ASVs (forward reads only)
+
+#### Pre-trained model
+
+ * silva-138-99-nb-classifier.qza (SILVA 138 Full length)
+
+#### Actual classifier
+
+Running classifier for Forward:
+
+```bash
+
+```
+
+
+#### Generating taxonomic bar plots
+
