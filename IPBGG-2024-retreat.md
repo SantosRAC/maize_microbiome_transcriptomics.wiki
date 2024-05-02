@@ -215,3 +215,60 @@ salmon quantmerge -c numreads --quants SRR5909626_Zma2_quant SRR5909627_Zma2_qua
 
 Additional analyses were comprised to confirm that low rRNA was present in samples (SortMErna) and that there was low contamination rate across samples (Kraken2). Given that all genotypes were mapped against the B73 predicted transcriptome and that there is high genetic variability across maize genotypes, a relatively low mapping rate would be expected even with low bacterial or rRNA contamination. In the future, we plan to employ the maize pan-transcriptome in further analyses.
 
+## 16S - generation of the ASVs
+
+### Creating Qiime2 artifact
+
+First step before any further analyses is to import Cutadapt reads into a Qiime2 artifact (using `QIIME2 v2023.7` on Sapelo2):
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=import_artifact_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=1G
+#SBATCH --time=2:00:00
+#SBATCH --output=import_artifact_assingle_fw_q20_150bp.out
+#SBATCH --error=import_artifact_assingle_fw_q20_150bp.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7 # Load software module
+
+qiime tools import \
+  --type 'SampleData[SequencesWithQuality]' \
+  --input-path /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/manifest_file_assingle_forward_q20_150bp.tsv\
+  --output-path paired-end_wallace2018_assingle_forward_q20_150bp.qza \
+  --input-format SingleEndFastqManifestPhred33V2
+```
+
+### Generating ASVs with Dada2
+
+Amplicon sequence variants were generated with `dada2 denoise-single`, considering only forward reads that passed Cutadapt criteria (minimum quality of 20 in both sides, reads still having at least 150bp after trimming):
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=dada2_qiime2_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=16
+#SBATCH --ntasks-per-node=16
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=44G
+#SBATCH --time=10:00:00
+#SBATCH --output=dada2_qiime2_as_single_q20_150bp.out
+#SBATCH --error=dada2_qiime2_as_single_q20_150bp.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7  # Load software module
+
+qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/paired-end_wallace2018_assingle_forward_q20_150bp.qza --p-trunc-len 0 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza
+```
