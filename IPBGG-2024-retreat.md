@@ -1,5 +1,9 @@
 # Poster presentation - Institute of Plant Breeding, Genetics & Genomics (IPBGG) 2024 retreat
 
+## Computational resources
+
+Part of the analyses were conducted on a local machine (Intel® Xeon(R) CPU E5-1620 v3 @ 3.50GHz × 8, with 64Gb RAM) and on Sapelo2 (GACRC, UGA), using the Slurm Workload Manager (therefore, some of the analyses below will have SLURM specific variables or commands, e.g. #SBATCH).
+
 ## Description of datasets
 
 ### 16S dataset
