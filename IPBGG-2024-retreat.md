@@ -122,4 +122,15 @@ cutadapt -q 20,20 -m 150:0 --cores=8 -g TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG -G GTC
 
 ### RNAseq dataset - TrimGalore
 
-RNAseq 
+RNAseq was cleaned with `TrimGalore v0.6.10`:
+
+```bash
+for FASTQ in $(ls *.fastq.gz);
+ do echo $FASTQ;
+ PREFIX=`echo $FASTQ | sed 's/.fastq.gz//g'` ;
+ OUTDIR=`echo $FASTQ | sed 's/.fastq.gz/_trim_galore/g'`;
+ if [ ! -d $OUTDIR ]; then
+  trim_galore --output_dir $OUTDIR --basename $PREFIX --cores 1 $FASTQ;
+ fi;
+done;
+```
