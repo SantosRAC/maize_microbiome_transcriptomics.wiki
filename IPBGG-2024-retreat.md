@@ -134,3 +134,9 @@ for FASTQ in $(ls *.fastq.gz);
  fi;
 done;
 ```
+
+## Quantifying gene expression
+
+Expression was quantified against the transcriptome derived from representative transcripts of [Maize v5 from Phytozome](https://phytozome-next.jgi.doe.gov/info/Zmays_Zm_B73_REFERENCE_NAM_5_0_55).
+
+
