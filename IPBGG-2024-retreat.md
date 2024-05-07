@@ -250,6 +250,34 @@ qiime tools import \
   --input-format SingleEndFastqManifestPhred33V2
 ```
 
+Creating artifacts for raw reads:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=import_artifact_rawreads_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=1G
+#SBATCH --time=10:00:00
+#SBATCH --output=import_rawreads_artifact.out
+#SBATCH --error=import_rawreads_artifact.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7 # Load software module
+
+qiime tools import \
+  --type 'SampleData[SequencesWithQuality]' \
+  --input-path /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/manifest_file_rawreads.tsv \
+  --output-path single-end_wallace2018.qza \
+  --input-format SingleEndFastqManifestPhred33V2
+```
+
 ### Generating ASVs with Dada2
 
 Amplicon sequence variants were generated with `dada2 denoise-single`, considering only forward reads that passed Cutadapt criteria (minimum quality of 20 in both sides, reads still having at least 150bp after trimming):
