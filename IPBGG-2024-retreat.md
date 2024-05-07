@@ -488,7 +488,7 @@ TSV file (includes one column with taxon associated with each OTU):
 Raw tables from `salmon quantmerge`:
 
  * [Zma2_counts_matrix.tar.gz](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238851/Zma2_counts_matrix.tar.gz) (Salmon estimated counts)
- * Zma2_counts_matrix.tar.gz (unable to upload a file this size to GitHub)
+ * Zma2_tpm_matrix.tar.gz (unable to upload a file this size to GitHub)
 
 
 
