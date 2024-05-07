@@ -472,8 +472,15 @@ qiime taxa barplot --i-table ../../dada2/rawreads/table-paired-end_wallace2018_a
 
 The OTU table for downstream analyses was obtained from Dr. Wallace [FigShare repository]([FigShare](https://doi.org/10.6084/m9.figshare.5886769.v2)) associated with the original publication ([Wallace et al (2018)](https://apsjournals.apsnet.org/doi/full/10.1094/PBIOMES-02-18-0008-R)).
 
-biom convert -i 2f_otu_table.sample_filtered.no_mitochondria_chloroplast.biom -o 2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.tsv --to-tsv --header-key taxonomy
+Prior to any analysis, I generated a feature table from the `.biom` file:
 
+```bash
+biom convert -i 2f_otu_table.sample_filtered.no_mitochondria_chloroplast.biom -o 2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.tsv --to-tsv --header-key taxonomy
+```
+
+TSV file (includes one column with taxon associated with each OTU):
+
+ * [2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238715/2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.txt)
 
 
 ### RNA matrix
