@@ -69,6 +69,9 @@ fastqc --outdir "$OUTDIR"/1 $FASTQ1
 fastqc --outdir "$OUTDIR"/2 $FASTQ2
 ```
 
+`MultiQC v1.21` was used to combine results of forward or reverse reads only in single reports.
+
+
 ### RNAseq dataset
 
 Running `FastQC v0.11.9`:
@@ -271,6 +274,31 @@ cd $SLURM_SUBMIT_DIR
 ml QIIME2/2023.7  # Load software module
 
 qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/paired-end_wallace2018_assingle_forward_q20_150bp.qza --p-trunc-len 0 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza
+```
+
+Amplicon sequence variants were also generated with `dada2 denoise-single`, considering only forward reads, but using the raw reads setting a truncate position of `180bp`:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=dada2_qiime2_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=16
+#SBATCH --ntasks-per-node=16
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=44G
+#SBATCH --time=10:00:00
+#SBATCH --output=dada2_qiime2_as_single_rawreads.out
+#SBATCH --error=dada2_qiime2_as_single_rawreads.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml QIIME2/2023.7
+ml q2-dada2/2023.5.0-QIIME2-2023.7
+
+qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/single-end_wallace2018.qza --p-trunc-len 180 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza
 ```
 
 ### Classifying ASVs (forward reads only)
