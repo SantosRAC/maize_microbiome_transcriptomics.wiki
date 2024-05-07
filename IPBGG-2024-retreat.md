@@ -472,7 +472,7 @@ qiime taxa barplot --i-table ../../dada2/rawreads/table-paired-end_wallace2018_a
 
 The OTU table for downstream analyses was obtained from Dr. Wallace [FigShare repository]([FigShare](https://doi.org/10.6084/m9.figshare.5886769.v2)) associated with the original publication ([Wallace et al (2018)](https://apsjournals.apsnet.org/doi/full/10.1094/PBIOMES-02-18-0008-R)).
 
-Prior to any analysis, I generated a feature table from the `.biom` file:
+Prior to any analysis, I generated a feature table from the `.biom` file with `biom` in `qiime2-amplicon-2023.9`:
 
 ```bash
 biom convert -i 2f_otu_table.sample_filtered.no_mitochondria_chloroplast.biom -o 2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.tsv --to-tsv --header-key taxonomy
