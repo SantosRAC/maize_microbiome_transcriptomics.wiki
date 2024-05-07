@@ -314,7 +314,7 @@ ml QIIME2/2023.7  # Load software module
 qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/paired-end_wallace2018_assingle_forward_q20_150bp.qza --p-trunc-len 0 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza
 ```
 
-Key highlights on poster:
+**Key highlights on poster:**
 
  * Short ASVs comprising most of ASV frequencies in several samples
  * A considerable portion of samples have most of ASVs as 'unassigned' taxon in classification stage
@@ -344,7 +344,7 @@ ml q2-dada2/2023.5.0-QIIME2-2023.7
 qiime dada2 denoise-single --i-demultiplexed-seqs /scratch/rc61809/16S_pipeline/import_reads_qiime2_artifact/single-end_wallace2018.qza --p-trunc-len 180 --p-n-threads 16 --o-table table-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza --o-representative-sequences rep-seqs-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza --o-denoising-stats stats-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza
 ```
 
-Key highlights on poster:
+**Key highlights on poster:**
 
  * A considerable portion of samples have most of ASVs as 'unassigned' taxon in classification stage (similar to Dada2 after cutadapt)
 
