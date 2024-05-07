@@ -470,6 +470,10 @@ qiime taxa barplot --i-table ../../dada2/rawreads/table-paired-end_wallace2018_a
 
 ### OTU count matrix
 
+The OTU table for downstream analyses was obtained from Dr. Wallace [FigShare repository]([FigShare](https://doi.org/10.6084/m9.figshare.5886769.v2)) associated with the original publication ([Wallace et al (2018)](https://apsjournals.apsnet.org/doi/full/10.1094/PBIOMES-02-18-0008-R)).
+
+biom convert -i 2f_otu_table.sample_filtered.no_mitochondria_chloroplast.biom -o 2f_otu_table.sample_filtered.no_mitochondria_chloroplast_taxonomy.tsv --to-tsv --header-key taxonomy
+
 
 
 ### RNA matrix
