@@ -252,8 +252,7 @@ qiime tools import \
 
 Manifest file:
 
- * 
-[manifest_file_assingle_forward_q20_150bp.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238483/manifest_file_assingle_forward_q20_150bp.txt)
+ * [manifest_file_assingle_forward_q20_150bp.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238483/manifest_file_assingle_forward_q20_150bp.txt)
 
 
 Creating artifacts for raw reads:
@@ -286,8 +285,7 @@ qiime tools import \
 
 Manifest file:
 
- * 
-[manifest_file_rawreads.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238445/manifest_file_rawreads.txt)
+ * [manifest_file_rawreads.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238445/manifest_file_rawreads.txt)
 
 
 ### Generating ASVs with Dada2
