@@ -463,7 +463,71 @@ ml QIIME2/2023.7  # Load software module
 qiime taxa barplot --i-table ../../dada2/rawreads/table-paired-end_wallace2018_assingle_forward_rawreads-dada2.qza --i-taxonomy silva_taxonomy_fw_rawreads.qza --m-metadata-file /home/rc61809/16S_Wallace2018/Metadata/sample-metadata.tsv --o-visualization taxa-bar-plots_assingle_forward_rawreads_silva.qza
 ```
 
+## 16S - Kraken2 analyses
 
+### Creating Kraken2 database with SILVA sequences
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=build_kraken2db_silva_wallace2018
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=30G
+#SBATCH --time=1-00:00:00
+#SBATCH --output=build_kraken2db_silva_wallace2018.out
+#SBATCH --error=build_kraken2db_silva_wallace2018.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+ml Kraken2/2.1.3-gompi-2022a  # Load software module
+
+DBNAME=/scratch/rc61809/16S_pipeline/Kraken2/database
+
+kraken2-build --download-taxonomy --threads 8 --db $DBNAME
+kraken2-build --db $DBNAME --special silva
+kraken2-build --build --threads 8 --db $DBNAME
+```
+
+### Running Kraken2 with the ASV representative sequences
+
+Running Kraken2 with the ASV representative sequences for Dada2 results using raw reads:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=kraken2_wallace2018_silva
+#SBATCH --partition=batch
+#SBATCH --nodes=1
+#SBATCH --ntasks=16
+#SBATCH --ntasks-per-node=16
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=20G
+#SBATCH --time=10:00:00
+#SBATCH --output=kraken2_wallace2018_asvs.out
+#SBATCH --error=kraken2_wallace2018_asvs.err
+#SBATCH --mail-user=renatoacsantos@uga.edu
+#SBATCH --mail-type=ALL
+
+cd $SLURM_SUBMIT_DIR
+
+FASTA=/scratch/rc61809/16S_pipeline/dada2/rawreads/rep-seqs-paired-end_wallace2018_assingle_forward_rawreads-dada2/repseqs_dada2_rawreads_180bp_dna-sequences.fasta
+REPORTFILE=repseqs_dada2_rawreads_180bp_kraken2_silva_report.txt
+OUTFILE=repseqs_dada2_rawreads_180bp_kraken2_silva.txt
+DBNAME=/scratch/rc61809/16S_pipeline/Kraken2/database
+OUTDIR=kraken2_out
+
+if [ ! -d $OUTDIR ]; then
+  mkdir $OUTDIR
+fi
+
+ml Kraken2/2.1.3-gompi-2022a  # Load software module
+
+kraken2 --db $DBNAME --threads 16 --use-names --report $OUTDIR/$REPORTFILE --output $OUTDIR/$OUTFILE $FASTA
+```
 
 ## Integration of RNAseq and 16S - correlation analyses
 
