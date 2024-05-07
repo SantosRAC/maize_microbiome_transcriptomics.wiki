@@ -496,11 +496,11 @@ Raw tables from `salmon quantmerge`:
 
 
 
-### Development of CoNekT Grasses Microbiome
+## Development of CoNekT Grasses Microbiome
 
 Currently, the platform is being developed in a private GitLab repository, which will be publicly available open publication, or in a future presentation of a tested/mature version.
 
-### Figure generation
+## Figure generation
 
 Codes to generate part of the figures are available [here](https://github.com/SantosRAC/maize_microbiome_transcriptomics/tree/main/poster_presentation_notebooks/ipbgg_retreat_2024).
 
