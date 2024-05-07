@@ -429,31 +429,14 @@ ml QIIME2/2023.7  # Load software module
 qiime taxa barplot --i-table ../../dada2/q20_150bp/table-paired-end_wallace2018_assingle_forward_q20_150bp-dada2.qza --i-taxonomy silva_taxonomy_fw_q20_150bp.qza --m-metadata-file /home/rc61809/16S_Wallace2018/Metadata/sample-metadata.tsv --o-visualization taxa-bar-plots_assingle_forward_q20_150bp_silva.qza
 ```
 
-
-### Diagnostics/consistency step - comparing ASVs with OTUs in the original manuscript
-
-#### Overview of taxonomy in both analyses
-
-
-
-#### Comparison of representative sequences for ASVs and OTUs
-
-
-
-### Taxonomy-based ASV Filtering
-
-
-### Clustering ASVs into OTUs
-
-
 ## Integration of RNAseq and 16S - correlation analyses
 
 
-### Normalization of ASV count matrices
+### OTU count matrix
 
 
 
-### Normalization of RNAseq data
+### RNA matrix
 
 
 
