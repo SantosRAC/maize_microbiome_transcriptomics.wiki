@@ -250,6 +250,10 @@ qiime tools import \
   --input-format SingleEndFastqManifestPhred33V2
 ```
 
+Manifest file:
+
+ * 
+
 Creating artifacts for raw reads:
 
 ```bash
@@ -277,6 +281,12 @@ qiime tools import \
   --output-path single-end_wallace2018.qza \
   --input-format SingleEndFastqManifestPhred33V2
 ```
+
+Manifest file:
+
+ * 
+[manifest_file_rawreads.txt](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15238445/manifest_file_rawreads.txt)
+
 
 ### Generating ASVs with Dada2
 
