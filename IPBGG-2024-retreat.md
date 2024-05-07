@@ -472,7 +472,7 @@ qiime taxa barplot --i-table ../../dada2/rawreads/table-paired-end_wallace2018_a
 
 ### Development of CoNekT Grasses Microbiome
 
-Currently, the platform is being developed in a private GitLab repository, which will be publicly available open publication, or in a future presentaion of a tested/mature version.
+Currently, the platform is being developed in a private GitLab repository, which will be publicly available open publication, or in a future presentation of a tested/mature version.
 
 
 
