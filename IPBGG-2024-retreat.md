@@ -560,9 +560,9 @@ Raw tables from `salmon quantmerge`:
  * Zma2_tpm_matrix.tar.gz (unable to upload a file this size to GitHub)
 
 
+### Actual correlation analyses
 
-### Actual correlation analyses with CorALS
-
+Here is the [notebook PDF](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/cee6d0dbc9962969f21d7337ab79316af78b0afa/poster_presentation_notebooks/ipbgg_retreat_2024/expr_otus_correlations.pdf) with correlation analyses.
 
 
 ## Development of CoNekT Grasses Microbiome
