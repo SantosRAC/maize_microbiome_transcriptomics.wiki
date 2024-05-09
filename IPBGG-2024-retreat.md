@@ -2,6 +2,11 @@
 
 Here I (RACS) describe the analyses associated with the poster presentation on the IPBGG 2024 retreat entitled "Correlation analysis of paired transcriptomic and metataxonomic datasets of leaves across diverse maize lines". Authors: Renato Augusto Correa dos Santos, Diego Mauricio Riano-Pachon and Jason G. Wallace ([corresponding author](mailto:jason.wallace@uga.edu)).
 
+Here is the [poster file](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/cee6d0dbc9962969f21d7337ab79316af78b0afa/poster_presentation_notebooks/ipbgg_retreat_2024/IPBGG%20retreat%202024.pdf).
+
+![IPBGG retreat 2024](https://github.com/SantosRAC/maize_microbiome_transcriptomics/assets/7959954/9037993d-af2f-4340-b061-9b8f2de96d3a)
+
+
 ## Computational resources
 
 Part of the analyses were conducted on a local machine with Ubuntu 22 (Intel® Xeon(R) CPU E5-1620 v3 @ 3.50GHz × 8, with 64Gb RAM) and on Sapelo2 (GACRC, UGA), using the Slurm Workload Manager (therefore, some of the analyses below will have SLURM specific variables or commands, e.g. #SBATCH).
