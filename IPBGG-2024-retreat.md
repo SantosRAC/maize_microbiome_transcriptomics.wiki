@@ -1,6 +1,6 @@
 # Poster presentation - Institute of Plant Breeding, Genetics & Genomics (IPBGG) 2024 retreat
 
-Here I (RACS) describe the analyses associated with the poster presentation on the IPBGG 2024 retreat entitled "Correlation analysis of paired transcriptomic and metataxonomic datasets of leaves across diverse maize lines". Authors: Renato Augusto Correa dos Santos ([corresponding author](mailto:renatoacsantos@gmail.com)), Diego Mauricio Riano-Pachon and Jason G. Wallace.
+Here I (RACS) describe the analyses associated with the poster presentation on the IPBGG 2024 retreat entitled "Correlation analysis of paired leaf transcriptome and microbiome across diverse maize lines". Authors: Renato Augusto Correa dos Santos ([corresponding author](mailto:renatoacsantos@gmail.com)), Diego Mauricio Riano-Pachon and Jason G. Wallace.
 
 Here is the [poster file](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/cee6d0dbc9962969f21d7337ab79316af78b0afa/poster_presentation_notebooks/ipbgg_retreat_2024/IPBGG%20retreat%202024.pdf).
 
