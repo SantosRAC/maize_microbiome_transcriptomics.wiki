@@ -4,6 +4,9 @@ Here I (RACS) describe the analyses associated with the poster presentation on t
 
 Here is the [poster file](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/cee6d0dbc9962969f21d7337ab79316af78b0afa/poster_presentation_notebooks/ipbgg_retreat_2024/IPBGG%20retreat%202024.pdf).
 
+Here is the 
+[2024-PBGG-Poster-Abstracts file](https://github.com/SantosRAC/maize_microbiome_transcriptomics/files/15397706/2024-PBGG-Poster-Abstracts.pdf)
+
 ![IPBGG retreat 2024](https://github.com/SantosRAC/maize_microbiome_transcriptomics/assets/7959954/9037993d-af2f-4340-b061-9b8f2de96d3a)
 
 
