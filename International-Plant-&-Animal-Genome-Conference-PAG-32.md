@@ -23,7 +23,7 @@ The generation of co-expression networks using corALS described here (co-express
 * [co_exp_day_periods_workflow](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_exp_day_periods_workflow.Rmd)
 
 
-### Generation of co-occurence networks
+### Generation of co-occurrence networks
 
 Operational Taxonomic Units (OTUs) and counts table were originally generated in a study ([Wallace et al. 2018](https://apsjournals.apsnet.org/doi/10.1094/PBIOMES-02-18-0008-R)) from [Wallace Lab](https://wallacelab.uga.edu/).
 
