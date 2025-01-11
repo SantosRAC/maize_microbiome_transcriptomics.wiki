@@ -37,10 +37,17 @@ Generation of co-occurrence networks with Spiec-Easi / graphical model (R notebo
 
 ### Generation of cross-correlation networks
 
+Generation of cross-correlation results are described here (using SparXCC):
+* [sparxcc_pag2025](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/sparxcc_pag2025.Rmd)
+Clustering the bi-partite networks (OTU-gene) with Beckett method:
+* [clustering_sparxcc_bipartite_networks](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/clustering_sparxcc_bipartite_networks.Rmd)
+Plotting distribution of m values for day and night samples and computing clusters:
+* [cross_correlation_analyses](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/cross_correlation_analyses.ipynb)
 
 ### Development of CoNekT Grasses Microbiome
 
-
+The development repository for CoNekT Grasses Microbiome can be accessed here:
+* [conekt_grasses_microbiome on GitHub](https://github.com/SantosRAC/conekt_grasses_microbiome)
 
 
 
