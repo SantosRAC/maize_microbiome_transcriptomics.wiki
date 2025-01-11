@@ -1,13 +1,12 @@
 # Poster presentation ‐ Plant Center 2024 retreat
 
-Brief sentence summarizing the page
+Corresponding author:
 
-PNG with the poster
+* Renato Augusto Correa dos Santos ([renatoacsantos@gmail.com](mailto:renatoacsantos@gmail.com))
 
-## Computational resources
+## The poster
 
-
-## Description of datasets for the study case
+![Plant Center retreat 2024 - v3](https://github.com/user-attachments/assets/35ffa224-2f5a-4d9e-890f-0d5abebb6d09)
 
 
 ## Pre-processing data used to populate CoNekT Grasses Microbiome
