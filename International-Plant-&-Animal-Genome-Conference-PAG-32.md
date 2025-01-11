@@ -14,6 +14,10 @@ Corresponding author:
 
 ### Generation of co-expression networks
 
+The quantification of transcript expression (representative transcript of Maize genome v5) was described previously, in two events our group attended in 2024:
+* [Institute of Plant Breeding, Genetics & Genomics (IPBGG) 2024 retreat](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki/IPBGG-2024-retreat)
+* [Plant Center 2024 retreat](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki/Plant-Center-2024-retreat)
+
 
 
 ### Generation of co-occurence networks
