@@ -18,6 +18,9 @@ The quantification of transcript expression (representative transcript of Maize 
 * [Institute of Plant Breeding, Genetics & Genomics (IPBGG) 2024 retreat](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki/IPBGG-2024-retreat)
 * [Plant Center 2024 retreat](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki/Plant-Center-2024-retreat)
 
+The generation of co-expression networks using corALS described here (co-expression networks were generated with a subset of genes, based on expression level and variance) and exploratory analysis of expression matrix and network modules are described in the following notebooks:
+* [co_expression_networks_day_periods](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_expression_networks_day_periods.ipynb)
+* [co_exp_day_periods_workflow](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_exp_day_periods_workflow.Rmd)
 
 
 ### Generation of co-occurence networks
