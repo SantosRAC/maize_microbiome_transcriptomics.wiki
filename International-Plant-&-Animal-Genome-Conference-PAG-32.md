@@ -4,7 +4,7 @@
 
 Corresponding author:
 
-* Renato Augusto Correa dos Santos ([user@example.com](mailto:renatoacsantos@gmail.com))
+* Renato Augusto Correa dos Santos ([renatoacsantos@gmail.com](mailto:renatoacsantos@gmail.com))
 
 ## The poster
 
