@@ -1,11 +1,10 @@
 # International Plant & Animal Genome Conference PAG 32 (2025)
 
-Will be updated by Jan 12 !!!
+## The poster
 
-Will be updated by Jan 12 !!!
+![PAG 2025](https://github.com/user-attachments/assets/86234d23-fb89-406c-a7df-ecf4924e3db5)
 
-Will be updated by Jan 12 !!!
+## Methods
 
-Will be updated by Jan 12 !!!
+### Generation of co-expression networks
 
-Will be updated by Jan 12 !!!
