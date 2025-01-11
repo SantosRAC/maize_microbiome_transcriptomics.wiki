@@ -14,3 +14,26 @@ Corresponding author:
 
 ### Generation of co-expression networks
 
+
+
+### Generation of co-occurence networks
+
+Operational Taxonomic Units (OTUs) and counts table were originally generated in a study ([Wallace et al. 2018](https://apsjournals.apsnet.org/doi/10.1094/PBIOMES-02-18-0008-R)) from [Wallace Lab](https://wallacelab.uga.edu/).
+
+Filtering OTUs (abundance and variance):
+* [filter_original_otu_counts_day_periods_with_paired_rnaseq](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/filter_original_otu_counts_day_periods_with_paired_rnaseq.ipynb)
+
+Note that the same R notebook describes the generation of CPM matrix. It was not used to compute associations, but was still uploaded to CoNekT Grasses Microbiome.
+
+Generation of co-occurrence networks with Spiec-Easi / graphical model (R notebook):
+* [co_occurrence_networks_wallace_etal_2018](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_occurrence_networks_wallace_etal_2018.Rmd)
+
+### Generation of cross-correlation networks
+
+
+### Development of CoNekT Grasses Microbiome
+
+
+
+
+
