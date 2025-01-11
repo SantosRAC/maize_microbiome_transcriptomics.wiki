@@ -49,5 +49,5 @@ Plotting distribution of m values for day and night samples and computing cluste
 The development repository for CoNekT Grasses Microbiome can be accessed here:
 * [conekt_grasses_microbiome on GitHub](https://github.com/SantosRAC/conekt_grasses_microbiome)
 
-
+CoNekT Grasses Microbiome, and other platforms being developed by our research group, including CoNekT Grasses and PaGeD, derive from CoNekT, described in 2018 by [Proost and Mutwil](https://academic.oup.com/nar/article/46/W1/W133/4990637). Their code can be accessed on [this GitHub repository](https://github.com/sepro/CoNekT).
 
