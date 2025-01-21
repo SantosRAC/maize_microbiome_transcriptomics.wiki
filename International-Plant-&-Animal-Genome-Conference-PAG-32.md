@@ -22,6 +22,8 @@ The generation of co-expression networks using corALS described here (co-express
 * [co_expression_networks_day_periods](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_expression_networks_day_periods.ipynb)
 * [co_exp_day_periods_workflow](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_exp_day_periods_workflow.Rmd)
 
+The expression analysis of selected circadian genes are carried out here:
+* [plots_circadian_genes](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/plots_circadian_genes.ipynb)
 
 ### Generation of co-occurrence networks
 
