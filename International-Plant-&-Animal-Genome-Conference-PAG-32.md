@@ -16,7 +16,7 @@ PS: if you are interested in knowing more about other things I have done during 
 
 ## Methods
 
-### Generation of co-expression networks
+### Generation and Analysis of co-expression networks
 
 The quantification of transcript expression (representative transcript of Maize genome v5) was described previously, in two events our group attended in 2024:
 * [Institute of Plant Breeding, Genetics & Genomics (IPBGG) 2024 retreat](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki/IPBGG-2024-retreat)
@@ -32,7 +32,7 @@ The expression analysis of selected circadian genes are carried out here:
 An updated version with Violin plots (for a talk after PAG):
 * [plots_circadian_genes](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/pfg_seminar/plots_circadian_genes.ipynb)
 
-### Generation of co-occurrence networks
+### Generation and Analysis of co-occurrence networks
 
 Operational Taxonomic Units (OTUs) and counts table were originally generated in a study ([Wallace et al. 2018](https://apsjournals.apsnet.org/doi/10.1094/PBIOMES-02-18-0008-R)) from [Wallace Lab](https://wallacelab.uga.edu/).
 
@@ -44,7 +44,7 @@ Note that the same R notebook describes the generation of CPM matrix. It was not
 Generation of co-occurrence networks with Spiec-Easi / graphical model (R notebook):
 * [co_occurrence_networks_wallace_etal_2018](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/co_occurrence_networks_wallace_etal_2018.Rmd)
 
-### Generation of cross-correlation networks
+### Generation and Analysis of cross-correlation networks
 
 Generation of cross-correlation results are described here (using SparXCC):
 * [sparxcc_pag2025](https://github.com/SantosRAC/maize_microbiome_transcriptomics/blob/main/poster_presentation_notebooks/pag_2025/sparxcc_pag2025.Rmd)
