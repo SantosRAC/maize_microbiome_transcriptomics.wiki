@@ -6,6 +6,10 @@ Corresponding author:
 
 * Renato Augusto Correa dos Santos ([renatoacsantos@gmail.com](mailto:renatoacsantos@gmail.com))
 
+PS: if you are interested in knowing more about other things I have done during my internship at the University of Georgia, here is a list of conferences I attended and other useful links:
+
+* [Renato Santos UGA Postdoc Internship 2024-2025 - main wiki page](https://github.com/SantosRAC/maize_microbiome_transcriptomics/wiki)
+
 ## The poster
 
 ![PAG 2025](https://github.com/user-attachments/assets/86234d23-fb89-406c-a7df-ecf4924e3db5)
